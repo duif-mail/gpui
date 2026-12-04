@@ -30,7 +30,6 @@ block2 = "0.6"
 bytemuck = "1"
 bytes = "1.0"
 cbindgen = { version = "0.28.0", default-features = false }
-chrono = { version = "0.4", default-features = false, features = ["std", "serde"] }
 console_error_panic_hook = "0.1.7"
 core-foundation = "0.10"
 core-foundation-sys = "0.8.6"
@@ -87,6 +86,7 @@ image = { version = "0.25.1", default-features = false, features = [
 ] }
 inventory = "0.3.19"
 itertools = "0.14.0"
+jiff = "0.2"
 js-sys = "0.3"
 libc = "0.2"
 log = { version = "0.4", default-features = false, features = ["std"] }
