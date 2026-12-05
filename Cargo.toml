@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/bench_metrics", "crates/gpui", "crates/gpui_apple", "crates/gpui_ios", "crates/gpui_linux", "crates/gpui_macos", "crates/gpui_macros", "crates/gpui_platform", "crates/gpui_shared_string", "crates/gpui_util", "crates/gpui_web", "crates/gpui_wgpu", "crates/gpui_windows", "crates/http_client", "crates/refineable", "crates/refineable/derive_refineable", "crates/scheduler", "crates/sum_tree"]
+members = ["crates/bench_metrics", "crates/gpui", "crates/gpui_apple", "crates/gpui_d3d11", "crates/gpui_ios", "crates/gpui_linux", "crates/gpui_macos", "crates/gpui_macros", "crates/gpui_platform", "crates/gpui_shared_string", "crates/gpui_util", "crates/gpui_web", "crates/gpui_wgpu", "crates/gpui_windows", "crates/http_client", "crates/refineable", "crates/refineable/derive_refineable", "crates/scheduler", "crates/sum_tree"]
 default-members = ["crates/gpui", "crates/gpui_platform"]
 
 [workspace.package]
@@ -50,6 +50,7 @@ futures = "0.3.34"
 futures-concurrency = "7.7.1"
 gpui = { path = "crates/gpui", default-features = false }
 gpui_apple = { path = "crates/gpui_apple" }
+gpui_d3d11 = { path = "crates/gpui_d3d11" }
 gpui_ios = { path = "crates/gpui_ios" }
 gpui_linux = { path = "crates/gpui_linux", default-features = false }
 gpui_macos = { path = "crates/gpui_macos", default-features = false }
@@ -59,7 +60,7 @@ gpui_shared_string = { path = "crates/gpui_shared_string" }
 gpui_util = { path = "crates/gpui_util" }
 gpui_web = { path = "crates/gpui_web", default-features = false }
 gpui_wgpu = { path = "crates/gpui_wgpu" }
-gpui_windows = { path = "crates/gpui_windows", default-features = false }
+gpui_windows = { path = "crates/gpui_windows" }
 hdrhistogram = { version = "7", default-features = false }
 heapless = "0.9.2"
 heck = "0.5"
