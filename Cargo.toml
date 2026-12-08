@@ -21,7 +21,7 @@ ashpd = { version = "0.13", default-features = false, features = [
     "settings"
 ] }
 async-channel = { version = "2.5", default-features = false }
-async-task = "4.7"
+async-task = "4.8.0"
 async-tungstenite = "0.33"
 backtrace = "0.3"
 bench_metrics = { path = "crates/bench_metrics" }
@@ -215,7 +215,7 @@ objc2-user-notifications = { version = "0.3", default-features = false, features
     "UNNotificationTrigger",
     "UNUserNotificationCenter",
 ] }
-oo7 = { git = "https://github.com/zed-industries/oo7", rev = "731c1215edb6905876c6137ab300428c7b8d7c13", version = "0.6", default-features = false }
+oo7 = { version = "0.7.3", default-features = false }
 parking_lot = "0.12.1"
 pathfinder_geometry = "0.5"
 perf-event = { package = "perf-event2", version = "0.7.4" }
@@ -268,7 +268,7 @@ wasm-bindgen-futures = "0.4"
 wasm_thread = { git = "https://github.com/zed-industries/wasm_thread", rev = "0cf96c7708dfb97ccf3da50347e25edcf75d6937", version = "0.3", features = ["es_modules"] }
 web-sys = "0.3"
 web-time = "1.1.0"
-wgpu = { git = "https://github.com/gfx-rs/wgpu", rev = "40f4aac8ab1a6c7830f869a4eefd643322a897d5", default-features = false }
+wgpu = { version = "31.0.1", default-features = false }
 which = "8"
 windows-core = "0.62"
 windows-registry = "0.6.0"
@@ -350,5 +350,4 @@ nonminimal_bool = "allow"
 # this workspace on purpose.
 
 [patch.crates-io]
-async-task = { git = "https://github.com/smol-rs/async-task", rev = "41fd3359c75e221bd8b187a8ee361aa309c1714c" }
 calloop = { git = "https://github.com/zed-industries/calloop", rev = "3759371fee14c40066d64777e2a36b6ffcc22590" }
